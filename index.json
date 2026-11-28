@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-area-image",
+  "kind": "area_image",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T07:43:25.189887+00:00",
+  "bundleCount": 12,
+  "fileCount": 12,
+  "totalBytes": 1275321,
+  "files": [
+    {
+      "path": "area_image_10/area_image_10.png",
+      "bundleName": "area_image/area_image_10",
+      "sha256": "07082d832a32277e8e3f2098a126bd9f19dca55b81709258d8b2233ee5f60736",
+      "size": 77759,
+      "width": 456,
+      "height": 128
+    },
+    {
+      "path": "area_image_17/area_image_17.png",
+      "bundleName": "area_image/area_image_17",
+      "sha256": "32cdeb303f4fa9f3d136dde7fc284cd6535aec13eca0fc3c56da675376d9a99c",
+      "size": 106621,
+      "width": 456,
+      "height": 128
+    },
+    {
+      "path": "area_image_18/area_image_18.png",
+      "bundleName": "area_image/area_image_18",
+      "sha256": "32136ea75f21fcd258f50c15f38149a1d2b50815bbba5ecc3a6c4562764e8585",
+      "size": 109642,
+      "width": 456,
+      "height": 128
+    },
+    {
+      "path": "area_image_19/area_image_19.png",
+      "bundleName": "area_image/area_image_19",
+      "sha256": "f93c494ca97c01fa7c9b3c9345a0cd29f761c159ffb58a42555fe6aa024bfdbc",
+      "size": 134929,
+      "width": 456,
+      "height": 128
+    },
+    {
+      "path": "area_image_20/area_image_20.png",
+      "bundleName": "area_image/area_image_20",
+      "sha256": "e346766b771f72bdeb557930e8c37a0979543412c468ef738e919720ab0b92ee",
+      "size": 115379,
+      "width": 456,
+      "height": 128
+    },
+    {
+      "path": "area_image_21/area_image_21.png",
+      "bundleName": "area_image/area_image_21",
+      "sha256": "e568aec3f0a9c7fa76cb73ca7fc9d8775111e5bfb35587207fb19c0770f241c6",
+      "size": 67634,
+      "width": 456,
+      "height": 128
+    },
+    {
+      "path": "area_image_23/area_image_23.png",
+      "bundleName": "area_image/area_image_23",
+      "sha256": "bca4cfb04ebc0eb0bcbbb561d7713c9787544a7241d4895829be77a173fa9111",
+      "size": 136605,
+      "width": 456,
+      "height": 128
+    },
+    {
+      "path": "area_image_24/area_image_24.png",
+      "bundleName": "area_image/area_image_24",
+      "sha256": "30ca2ec42af9c28e6b1bb72f52fe730bde1f9c4a95a81644393acdfc836d3a1b",
+      "size": 94692,
+      "width": 456,
+      "height": 128
+    },
+    {
+      "path": "area_image_5/area_image_5.png",
+      "bundleName": "area_image/area_image_5",
+      "sha256": "6824167978fb38734e59a1f98cf777b1e6266143cb43c4c0292c7cf2375cf547",
+      "size": 78279,
+      "width": 456,
+      "height": 128
+    },
+    {
+      "path": "area_image_7/area_image_7.png",
+      "bundleName": "area_image/area_image_7",
+      "sha256": "42d205842d0e99a382d501949f0905317b8518b4f2c448677393d64d24b0dfd8",
+      "size": 125449,
+      "width": 456,
+      "height": 128
+    },
+    {
+      "path": "area_image_8/area_image_8.png",
+      "bundleName": "area_image/area_image_8",
+      "sha256": "843d5e9976f4243494633fad6d6d7d3598504cfb047e34e8d229caac003aeb6b",
+      "size": 108892,
+      "width": 456,
+      "height": 128
+    },
+    {
+      "path": "area_image_9/area_image_9.png",
+      "bundleName": "area_image/area_image_9",
+      "sha256": "5750e56aa0d5973df45c7f202c85b9f75cd253f19a2b4ff32adab18ec592657d",
+      "size": 119440,
+      "width": 456,
+      "height": 128
+    }
+  ],
+  "bundles": [
+    {
+      "path": "bundles/area_image/area_image_10",
+      "bundleName": "area_image/area_image_10",
+      "sha256": "4abd19431de532a1bf102e0046d65192c5a48a758b4cf7568e80f978ecf825b2",
+      "size": 196678
+    },
+    {
+      "path": "bundles/area_image/area_image_17",
+      "bundleName": "area_image/area_image_17",
+      "sha256": "cc643b63a5588757efae2c0a81bf424ea07300fa737de9c93abcb8899b2e1613",
+      "size": 273814
+    },
+    {
+      "path": "bundles/area_image/area_image_18",
+      "bundleName": "area_image/area_image_18",
+      "sha256": "b0cf532347a5d0fad8a7a43d4ca15a17630f930da0f2bacc74d4adfb5cbf4a35",
+      "size": 254353
+    },
+    {
+      "path": "bundles/area_image/area_image_19",
+      "bundleName": "area_image/area_image_19",
+      "sha256": "92a0a189fe85dfd1025a92f0d2479fd061bb79d95c9fdecc75f0a762f09fbf99",
+      "size": 283509
+    },
+    {
+      "path": "bundles/area_image/area_image_20",
+      "bundleName": "area_image/area_image_20",
+      "sha256": "3a8530de56b3038e00dcf74bbe238699be94ab497cca89b64edf0493d69ec918",
+      "size": 268912
+    },
+    {
+      "path": "bundles/area_image/area_image_21",
+      "bundleName": "area_image/area_image_21",
+      "sha256": "bb63acbcdf3b68ba898fdd26b0fe4a6558c5526dd754e0a0d51493921073d588",
+      "size": 196533
+    },
+    {
+      "path": "bundles/area_image/area_image_23",
+      "bundleName": "area_image/area_image_23",
+      "sha256": "0de4e0d71db1a0f9ed8a7e3c4628098f7227a3df3368c7b8845a49e639fbcf3a",
+      "size": 283504
+    },
+    {
+      "path": "bundles/area_image/area_image_24",
+      "bundleName": "area_image/area_image_24",
+      "sha256": "160595a17247a31f93893a47389f0b98f1baf71d40d8ed45deca201187f0c3a7",
+      "size": 251223
+    },
+    {
+      "path": "bundles/area_image/area_image_5",
+      "bundleName": "area_image/area_image_5",
+      "sha256": "bccc12da9795450d877980addc94b4193e3804141c953d5ef107b8bd79f37481",
+      "size": 243167
+    },
+    {
+      "path": "bundles/area_image/area_image_7",
+      "bundleName": "area_image/area_image_7",
+      "sha256": "3e0b19cb9738299d790ea4776c090c30c53262743d0620bc43b334a0a96ac69a",
+      "size": 274305
+    },
+    {
+      "path": "bundles/area_image/area_image_8",
+      "bundleName": "area_image/area_image_8",
+      "sha256": "cec520af5efcbdb0285ba45e045a8cc71f47f275b100c4582819737dc23d46a2",
+      "size": 265279
+    },
+    {
+      "path": "bundles/area_image/area_image_9",
+      "bundleName": "area_image/area_image_9",
+      "sha256": "b99b5c18bd56b3182ddab770cf6a656eedfef0fdf224a1182c0b32448527ba56",
+      "size": 263898
+    }
+  ],
+  "bundleBytes": 3055175
+}
